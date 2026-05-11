@@ -1,0 +1,7 @@
+langchain==0.0.284
+langchain-openai>=0.0.1
+langchain-community>=0.0.1
+python-dotenv==1.0.0
+streamlit==1.22.0
+faiss-cpu==1.7.4
+openai==0.28.0

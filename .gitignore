@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.vscode/
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+faiss_store_openai.pkl
+keys.py
